@@ -22,16 +22,16 @@
 * Regression interpretation and evaluation
 * Non-parametric regression using Kernel Methods
 
+### 🔍 Dimensionality Reduction
+
+* Principal Component Analysis (PCA)
+* Feature reduction and visualization techniques
+
 ### 🤖 Machine Learning Techniques
 
 * Logistic Regression for classification
 * Decision Trees for classification tasks
 * Model training, testing, and evaluation
-
-### 🔍 Dimensionality Reduction
-
-* Principal Component Analysis (PCA)
-* Feature reduction and visualization techniques
 
 ### ⏳ Time Series Analysis
 
@@ -46,7 +46,7 @@
 
 ## 🛠️ Technologies & Tools
 
-* **Programming Languages:** Python / R
+* **Programming Languages:** Python
 * **Libraries:** Pandas, NumPy, Matplotlib, Scikit-learn, Statsmodels, SciPy
 * **Environment:** Jupyter Notebook, Google Colab, VS Code
 * **Version Control:** Git & GitHub
