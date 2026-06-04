@@ -48,7 +48,7 @@
 
 * **Programming Languages:** Python
 * **Libraries:** Pandas, NumPy, Matplotlib, Scikit-learn, Statsmodels, SciPy
-* **Environment:** Jupyter Notebook, Google Colab, VS Code
+* **Environment:** Google Colab
 * **Version Control:** Git & GitHub
 
 ## 📂 Repository Workflow
