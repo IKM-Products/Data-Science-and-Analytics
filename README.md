@@ -51,7 +51,7 @@
 * **Environment:** Google Colab
 * **Version Control:** Git & GitHub
 
-## 📂 Repository Workflow
+## ⚙️ Lab Workflow
 
 1. Import and preprocess datasets
 2. Perform statistical analysis and visualization
